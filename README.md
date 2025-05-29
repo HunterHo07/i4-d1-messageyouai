@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# MessageYou - Visual-First Civic Platform
 
-## Getting Started
+## 🚀 Startup Idea
+A universal, visual-first platform where users can snap a photo (of a person, car, place, item, shop, etc.) to start or join a topic. AI maps the image to a real-world entity—enabling public discussion, community reports, and civic history. Everything from scam alerts to kind deeds can now be documented, linked, and tracked.
 
-First, run the development server:
+## 💡 Core Concept
+**No need to know names, platforms, or tags—just point, post, and connect.**
+
+### The Problem
+- No central place to track people, businesses, or locations when problems or notable actions arise
+- Scams, crimes, kind acts, or lost items are lost in private messages or closed platforms
+- Users can't reach people/places without contacts or social handles
+- Businesses with fake promos, shady practices, or bad service are hard to flag at scale
+- No way to search reputation/history of an unknown face, plate, or place
+
+### The Solution
+- **Snap a photo** → AI maps it to a known (or new) real-world entity
+- Automatically surfaces existing reports, reviews, alerts, and threads
+- Anyone can post or reply: report scams, praise good acts, warn others, or join discussions
+- AI organizes all reports into unified "blocks" for each entity
+- Works for people, cars, businesses, places, events, products—anything visual
+
+## 🎯 Target Audience
+- Everyday users wanting to report or check on people, places, or things
+- Victims of scams or civic incidents
+- Local communities needing transparency and open reporting
+- Journalists, watchdogs, and concerned citizens
+- Small businesses and shops wanting to respond or claim their entity
+
+## 🏗️ Tech Stack
+- **Framework**: Next.js v15.3.2
+- **Styling**: Tailwind CSS v4
+- **Animations**: GSAP, Three.js
+- **Demo Engine**: Phaser 3 (2D), Three.js (3D)
+- **Design**: Futuristic, AI-inspired interface
+
+## 🚀 Getting Started
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the MVP.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📋 MVP Features
+- Camera/photo input → AI maps to entity or starts new one
+- Public, anonymous post threads per entity
+- Basic AI filtering (spam, hate, duplicates)
+- Search by face, plate, location, keyword
+- Post tags: good/bad, lost/found, scam, review
+- Basic voting & report system
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Design Philosophy
+- **Visual-first**: Photo = search + start
+- **Futuristic UI**: AI-inspired, modern design trends
+- **Responsive**: Perfect scaling on desktop and mobile
+- **Interactive**: Every element has hover, animation, or interaction
+- **Accessible**: High contrast, readable fonts, proper spacing
 
-## Learn More
+## 📱 Core Pages
+- **HomePage**: Hero, problem/solution, features, pricing
+- **DemoPage**: Working MVP simulation with 3+ levels
+- **Pitch Deck**: Investor presentation
+- **Why Us**: Competitive advantages
+- **Roadmap**: Development phases
+- **Sign-up**: User registration flow
 
-To learn more about Next.js, take a look at the following resources:
+## 🌟 Tagline
+**"Snap. Post. Expose. Remember."**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Building a trusted layer of public memory—so good actions shine, and bad actors can't hide.*
